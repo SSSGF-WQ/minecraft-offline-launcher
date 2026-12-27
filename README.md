@@ -16,6 +16,14 @@ the bundled wheels are installed offline. If no suitable Python exists, the
 official Python 3.13.7 installer is downloaded on demand (with SHA-256
 verification) and used to build that virtual environment.
 
+### Download mirrors
+
+- **China Mobile Cloud Drive (中国移动云盘)**:
+  [MinecraftLauncherSetup.exe](https://yun.139.com/shareweb/#/w/i/2zZhqg70LbJhi)
+  For easier access on a phone, open the share text in the China Mobile
+  Cloud Drive mobile app. The file is identical to the one in this repository
+  (SHA-256: `aaaa1820b115f5c11035602630bd1cc9c6d1eb2b8fdd6e91b42cc601a67dfa64`).
+
 ## Features
 
 - 🎮 **Offline launching** — configure username, version, Java path, and maximum
